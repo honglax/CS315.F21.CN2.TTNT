@@ -1,6 +1,6 @@
 ---
 name: academic-editing
-description: 'Edit and improve academic writing for the DS200 paper. Use for: proofread, fix grammar, improve clarity, strengthen argument, rewrite sentence, academic English, paraphrase, check structure, tighten abstract, fix passive voice, improve transitions, refine contribution statement, respond to reviewer, revise manuscript.'
+description: 'Edit and improve academic writing for the CS315 paper. Use for: proofread, fix grammar, improve clarity, strengthen argument, rewrite sentence, academic English, paraphrase, check structure, tighten abstract, fix passive voice, improve transitions, refine contribution statement, respond to reviewer, revise manuscript.'
 argument-hint: "What to edit — e.g. 'Proofread the abstract', 'Rewrite this paragraph more formally', 'Respond to reviewer: the dataset is too small'"
 ---
 

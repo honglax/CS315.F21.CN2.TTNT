@@ -2,7 +2,7 @@
 applyTo: 'src/**/*.py,scripts/**/*.py,notebooks/**/*.py,notebooks/**/*.ipynb'
 ---
 
-# Code Style — DS200 AI Face Detection Project
+# Code Style — CS315 AI Face Detection Project
 
 ## PyTorch Conventions
 

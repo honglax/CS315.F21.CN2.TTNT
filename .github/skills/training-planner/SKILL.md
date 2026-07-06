@@ -111,7 +111,7 @@ ls reports/latex/ 2>/dev/null && echo "latex: found" || echo "latex: missing"
 After running all checks, produce a status table in **Vietnamese** followed by a clear "Bước tiếp theo" block.
 
 ```
-## Kế hoạch thực thi — DS200 AI Face Detection
+## Kế hoạch thực thi — CS315 AI Face Detection
 
 | Bước | Hạng mục                         | Trạng thái | Ghi chú                                           |
 |------|----------------------------------|------------|---------------------------------------------------|

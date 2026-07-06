@@ -1,4 +1,4 @@
-# Kế Hoạch Viết Báo Cáo — DS200.F21.CN2 AI Face Detection
+# Kế Hoạch Viết Báo Cáo — CS315.F21.CN2.TTNT AI Face Detection
 
 > **Mục đích:** Tài liệu này phác thảo chi tiết kế hoạch viết báo cáo chính thức (`reports/report_draft.md`) theo đúng cấu trúc template BaoCao.docx.
 > **Người dùng:** Agent PaperWriter hoặc thành viên nhóm thực hiện viết báo cáo.

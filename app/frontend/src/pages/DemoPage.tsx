@@ -72,8 +72,6 @@ const features = [
 const members = [
   { mssv: '25410056', name: 'Lã Xuân Hồng' },
   { mssv: '25410150', name: 'Nguyễn Minh Trọng' },
-  { mssv: '25410034', name: 'Lê Quang Hoài Đức' },
-  { mssv: '25410104', name: 'Nguyễn Minh Nhật' },
   { mssv: '25410088', name: 'Trần Thanh Long' },
 ]
 

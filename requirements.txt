@@ -1,4 +1,4 @@
-# ── DS200.F21.CN2 — AI Face Detection ────────────────────────────────────
+# ── CS315.F21.CN2.TTNT — AI Face Detection ────────────────────────────────────
 # Python 3.11.15 recommended
 #
 # PyTorch must be installed separately — pick the right wheel for your

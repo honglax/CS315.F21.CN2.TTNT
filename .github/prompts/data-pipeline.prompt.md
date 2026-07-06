@@ -3,7 +3,7 @@ description: 'Scaffold the dataset merging, label normalization, dedup, and trai
 tools: [read, search, edit]
 ---
 
-Generate a complete `scripts/prepare_data.py` script for the DS200 AI face detection project.
+Generate a complete `scripts/prepare_data.py` script for the CS315 AI face detection project.
 
 The script must:
 

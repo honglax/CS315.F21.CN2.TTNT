@@ -1,4 +1,4 @@
-# DS200.F21.CN2 — Báo Cáo Phân Tích Khám Phá Dữ Liệu (EDA)
+# CS315.F21.CN2.TTNT — Báo Cáo Phân Tích Khám Phá Dữ Liệu (EDA)
 
 > **Notebook thực thi:** `notebooks/02_eda.ipynb`  
 > **Hình ảnh đầu ra:** `reports/eda/assets/`  

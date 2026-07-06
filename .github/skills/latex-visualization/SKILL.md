@@ -1,6 +1,6 @@
 ---
 name: latex-visualization
-description: 'Create LaTeX figures, tables, and diagrams for the DS200 paper. Use for: create LaTeX figure, write LaTeX table, TikZ diagram, pgfplots chart, confusion matrix, architecture diagram, flowchart, beamer slide, algorithm block, pseudocode, LaTeX equation, format results in LaTeX, full document structure.'
+description: 'Create LaTeX figures, tables, and diagrams for the CS315 paper. Use for: create LaTeX figure, write LaTeX table, TikZ diagram, pgfplots chart, confusion matrix, architecture diagram, flowchart, beamer slide, algorithm block, pseudocode, LaTeX equation, format results in LaTeX, full document structure.'
 argument-hint: "What to create — e.g. 'LaTeX table for main results', 'TikZ training pipeline', 'pgfplots ROC curve', 'Algorithm block for training loop', 'Full IEEE document shell'"
 ---
 

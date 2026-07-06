@@ -1,6 +1,6 @@
 ---
 name: report-drafting
-description: 'Draft or fill sections of the DS200 AI face detection academic report. Use for: write abstract, draft introduction, write related work, fill methodology, write results section, draft discussion, write conclusion, create slide outline, document findings from artifacts/.'
+description: 'Draft or fill sections of the CS315 AI face detection academic report. Use for: write abstract, draft introduction, write related work, fill methodology, write results section, draft discussion, write conclusion, create slide outline, document findings from artifacts/.'
 argument-hint: "Which section — e.g. 'Draft the Methodology section', 'Write abstract', 'Create slide outline', 'Fill Results from artifacts/'"
 ---
 
@@ -8,7 +8,7 @@ argument-hint: "Which section — e.g. 'Draft the Methodology section', 'Write a
 
 ## When to Use
 
-- Writing any section of the 15–20 page DS200 project report
+- Writing any section of the 15–20 page CS315 project report
 - Generating a first draft from experiment artifacts in `reports/` or `artifacts/`
 - Creating a 12–15 slide deck outline
 

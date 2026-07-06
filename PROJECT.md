@@ -1,6 +1,6 @@
-# DS200.F21.CN2 — AI Face Detection
+# CS315.F21.CN2.TTNT — AI Face Detection
 
-> **Course:** DS200.F21.CN2, UIT-VNU HCM  
+> **Course:** CS315.F21.CN2.TTNT, UIT-VNU HCM  
 > **Task:** Binary classification of real vs. AI-generated face images using EfficientNet-B0.
 
 ---

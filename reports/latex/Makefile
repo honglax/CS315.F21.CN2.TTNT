@@ -1,4 +1,4 @@
-## Makefile — DS200.F21.CN2 LaTeX Report
+## Makefile — CS315.F21.CN2.TTNT LaTeX Report
 ## Yêu cầu: XeLaTeX + BibTeX (TeX Live 2023+)
 
 MAIN   = main

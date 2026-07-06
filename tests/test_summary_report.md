@@ -1,4 +1,4 @@
-# Báo cáo Kiểm thử — DS200.F21.CN2
+# Báo cáo Kiểm thử — CS315.F21.CN2.TTNT
 
 > **Ngày thực hiện:** 26/05/2026
 > **Checkpoint sử dụng:** `artifacts/checkpoints/best_stage3.pth`

@@ -13,7 +13,7 @@ export function HeroSection() {
       <div className="animate-fade-in-up">
         <div className="flex items-center gap-2 font-mono text-[11px] text-[var(--cyan)] tracking-[0.15em] uppercase mb-4">
           <span className="inline-block w-6 h-px bg-[var(--cyan)]" />
-          DS200.F21.CN2 · UIT-VNU HCM · 2025
+          CS315.F21.CN2.TTNT · UIT-VNU HCM · 2025
         </div>
 
         <h1 className="font-display text-4xl lg:text-5xl font-bold leading-[1.15] tracking-tight mb-5">

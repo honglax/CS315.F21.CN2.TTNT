@@ -1,6 +1,6 @@
 # Tài Liệu Huấn Luyện Mô Hình — Phát Hiện Ảnh Khuôn Mặt Tạo Bởi AI
 
-> **Môn học:** DS200.F21.CN2 — Trường Đại học Công nghệ Thông tin, VNU-HCM
+> **Môn học:** CS315.F21.CN2.TTNT — Trường Đại học Công nghệ Thông tin, VNU-HCM
 > **Đề tài:** Phát hiện ảnh khuôn mặt Real/Fake (AI-generated)
 > **Ngày hoàn thành training:** 24/05/2026
 

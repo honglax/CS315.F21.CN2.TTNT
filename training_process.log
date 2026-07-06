@@ -1,7 +1,7 @@
 ======================================================================
 AI-GENERATED FACE DETECTION - TRAINING
 ======================================================================
-Config: D:\UIT\XyLyDuLieuLon_Thu5\DS200.F21.CN2.BigData\configs\train_config.yaml
+Config: D:\UIT\May-hoc-nang-cao\CS315.F21.CN2.TTNT\configs\train_config.yaml
 Random seed: 42
 Device: cuda
 GPU: NVIDIA GeForce RTX 5070
@@ -10,9 +10,9 @@ VRAM: 12.8 GB
 ----------------------------------------------------------------------
 Loading datasets...
 ----------------------------------------------------------------------
-D:\UIT\XyLyDuLieuLon_Thu5\DS200.F21.CN2.BigData\venv312\Lib\site-packages\albumentations\core\validation.py:114: UserWarning: ShiftScaleRotate is a special case of Affine transform. Please use Affine transform instead.
+D:\UIT\May-hoc-nang-cao\CS315.F21.CN2.TTNT\venv312\Lib\site-packages\albumentations\core\validation.py:114: UserWarning: ShiftScaleRotate is a special case of Affine transform. Please use Affine transform instead.
   original_init(self, **validated_kwargs)
-D:\UIT\XyLyDuLieuLon_Thu5\DS200.F21.CN2.BigData\src\dataset.py:94: UserWarning: Argument(s) 'max_holes, max_height, max_width, fill_value' are not valid for transform CoarseDropout
+D:\UIT\May-hoc-nang-cao\CS315.F21.CN2.TTNT\src\dataset.py:94: UserWarning: Argument(s) 'max_holes, max_height, max_width, fill_value' are not valid for transform CoarseDropout
   A.CoarseDropout(
 Train: 221,571 images
 Val  : 47,479 images

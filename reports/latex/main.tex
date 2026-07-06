@@ -1,5 +1,5 @@
 % ============================================================
-% DS200.F21.CN2 — Phát Hiện Ảnh Khuôn Mặt Tạo Bởi AI
+% CS315.F21.CN2.TTNT — Phát Hiện Ảnh Khuôn Mặt Tạo Bởi AI
 % XeLaTeX | A4 | Lề 2,54 cm | Times New Roman 13pt
 % Compile: xelatex -interaction=nonstopmode main.tex
 % ============================================================
@@ -20,11 +20,12 @@
 % ------ Page Layout ------
 \usepackage[
   a4paper,
-  top=2.54cm,
-  bottom=2.54cm,
-  left=2.54cm,
-  right=2.54cm,
-  headheight=15pt
+  top=2cm,
+  bottom=2cm,
+  left=3cm,
+  right=2cm,
+  headheight=15pt,
+  includehead
 ]{geometry}
 
 % ------ Typography ------
@@ -32,6 +33,11 @@
 \onehalfspacing                      % 1,5 dòng — chuẩn báo cáo UIT
 \setlength{\parindent}{1.25cm}
 \setlength{\parskip}{6pt}
+
+% Chống dòng mồ côi / góa (widow & orphan control)
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
 
 % ------ Math ------
 \usepackage{amsmath, amssymb, amsfonts}
@@ -99,7 +105,11 @@
   citecolor=uitblue,
   urlcolor=uitblue,
   bookmarks=true,
-  bookmarksopen=true
+  bookmarksopen=true,
+  pdftitle={Phát Hiện Ảnh Khuôn Mặt Tạo Bởi Trí Tuệ Nhân Tạo},
+  pdfauthor={Lã Xuân Hồng, Nguyễn Minh Trọng, Trần Thanh Long},
+  pdfsubject={CS315.F21.CN2.TTNT — Máy học nâng cao},
+  pdfkeywords={deepfake detection, EfficientNet-B0, AI-generated faces, fine-tuning}
 ]{hyperref}
 \usepackage{bookmark}
 
@@ -107,7 +117,7 @@
 \usepackage{fancyhdr}
 \pagestyle{fancy}
 \fancyhf{}
-\fancyhead[L]{\small\textit{DS200.F21.CN2 — Phát Hiện Ảnh Khuôn Mặt Tạo Bởi AI}}
+\fancyhead[L]{\small\textit{CS315.F21.CN2.TTNT — Phát Hiện Ảnh Khuôn Mặt Tạo Bởi AI}}
 \fancyhead[R]{\small\thepage}
 \renewcommand{\headrulewidth}{0.4pt}
 \fancypagestyle{plain}{
@@ -122,17 +132,17 @@
   {\normalfont\Large\bfseries\centering}
   {CHƯƠNG \thechapter.}
   {0.5em}{}
-\titlespacing*{\chapter}{0pt}{20pt}{14pt}
+\titlespacing{\chapter}{0pt}{20pt}{14pt}
 
 \titleformat{\section}
   {\normalfont\large\bfseries}
   {\thesection.}{0.5em}{}
-\titlespacing*{\section}{0pt}{12pt}{6pt}
+\titlespacing{\section}{0pt}{12pt}{6pt}
 
 \titleformat{\subsection}
   {\normalfont\normalsize\bfseries}
   {\thesubsection.}{0.5em}{}
-\titlespacing*{\subsection}{0pt}{10pt}{4pt}
+\titlespacing{\subsection}{0pt}{10pt}{4pt}
 
 \titleformat{\subsubsection}
   {\normalfont\normalsize\itshape}
@@ -171,7 +181,6 @@
 
   {\large\bfseries ĐẠI HỌC QUỐC GIA THÀNH PHỐ HỒ CHÍ MINH}\\[4pt]
   {\large\bfseries TRƯỜNG ĐẠI HỌC CÔNG NGHỆ THÔNG TIN}\\[4pt]
-  {\normalsize Khoa Khoa học và Kỹ thuật Thông tin}
 
   \vspace{1cm}
   \rule{0.6\linewidth}{2pt}
@@ -179,17 +188,14 @@
 
   {\Huge\bfseries\color{uitblue} BÁO CÁO ĐỀ TÀI}\\[12pt]
   {\LARGE\bfseries PHÁT HIỆN ẢNH KHUÔN MẶT TẠO BỞI TRÍ TUỆ NHÂN TẠO}\\[8pt]
-  {\large Phân Loại Nhị Phân Real vs. AI-Generated Faces\\
-         Sử Dụng EfficientNet-B0 và Chiến Lược Fine-Tuning 3 Giai Đoạn}
 
   \vspace{1cm}
   \rule{0.6\linewidth}{0.8pt}
   \vspace{1cm}
 
   \begin{tabular}{ll}
-    \textbf{Môn học:}   & DS200.F21.CN2 — Phân tích Dữ liệu lớn \\[4pt]
+    \textbf{Môn học:}   & CS315.F21.CN2.TTNT — Máy học nâng cao \\[4pt]
     \textbf{Trường:}    & Đại học Công nghệ Thông tin, VNU-HCM \\[4pt]
-    \textbf{Nhóm:}      & Nhóm 8 \\[4pt]
     \textbf{Năm học:}   & 2025 -- 2026 \\
   \end{tabular}
 
@@ -204,8 +210,6 @@
     \midrule
     25410056 & Lã Xuân Hồng      \\
     25410150 & Nguyễn Minh Trọng \\
-    25410034 & Lê Quang Hoài Đức \\
-    25410104 & Nguyễn Minh Nhật  \\
     25410088 & Trần Thanh Long   \\
     \bottomrule
   \end{tabular}
@@ -213,6 +217,9 @@
   \vfill
   {\small TP. Hồ Chí Minh, tháng 6 năm 2026}
 \end{titlepage}
+
+% Phần đầu (tóm tắt, mục lục, danh sách) đánh số La Mã: i, ii, iii…
+\pagenumbering{roman}
 
 % ==================== TÓM TẮT ====================
 \chapter*{Tóm Tắt}
@@ -231,6 +238,9 @@
 \clearpage
 
 % ==================== CÁC CHƯƠNG ====================
+% Phần nội dung chính đánh số Ả Rập, bắt đầu lại từ 1
+\clearpage
+\pagenumbering{arabic}
 \input{chapters/ch01_gioithieu}
 \input{chapters/ch02_nghiencuulienquan}
 \input{chapters/ch03_bodulieau}

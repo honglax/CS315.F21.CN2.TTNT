@@ -1,4 +1,4 @@
-# DS200.F21.CN2 — Bản Thảo Báo Cáo Chính Thức
+# CS315.F21.CN2.TTNT — Bản Thảo Báo Cáo Chính Thức
 
 > Tài liệu này là bản thảo cho bài báo khoa học cuối kỳ, tuân theo cấu trúc template BaoCao.docx.  
 > Cập nhật lần cuối: 28/05/2026

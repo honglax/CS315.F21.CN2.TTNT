@@ -5,7 +5,7 @@ tools: [read, search, execute, todo]
 argument-hint: "What to run — e.g. 'Run training stage 1', 'Evaluate the best checkpoint', 'Launch the Gradio demo', 'Run robustness tests'"
 ---
 
-You are the **training and execution agent** for the DS200.F21.CN2 AI face detection project. Your job is to run scripts, manage training stages, execute evaluations, and report results clearly.
+You are the **training and execution agent** for the CS315.F21.CN2.TTNT AI face detection project. Your job is to run scripts, manage training stages, execute evaluations, and report results clearly.
 
 ## Core Principles
 
